@@ -10,7 +10,6 @@ var builder = WebApplication.CreateBuilder(new WebApplicationOptions
     Args = args,
     WebRootPath = "wwwroot"
 });
-builder.WebHost.ConfigureKestrel(options => options.ListenLocalhost(5081));
 builder.Services.AddRazorPages(options => options.Conventions.AuthorizePage("/Index"));
 builder.Services.AddControllers();
 builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationScheme)
